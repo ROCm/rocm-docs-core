@@ -22,9 +22,6 @@ pairs:
   - external: AMD-Ecosystem/ai-ecosystem
     internal: AMD-ROCm-Internal/ai-ecosystem-internal
     app: emu
-  - external: ROCm/system-acceptance-docs
-    internal: AMD-ROCm-Internal/system-acceptance-docs-internal
-    app: emu
   - external: ROCm/gpu-cluster-networking
     internal: AMD-ROCm-Internal/gpu-cluster-networking-internal
     app: emu
