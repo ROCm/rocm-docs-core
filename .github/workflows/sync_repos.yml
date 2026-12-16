@@ -76,6 +76,7 @@ jobs:
           # Scope the token to only what the sync needs: clone + push branch contents.
           permission-contents: write
           permission-metadata: read
+          permission-workflows: write
 
       - name: Generate token (EMU app)
         id: app-token-emu
@@ -89,6 +90,7 @@ jobs:
           # Scope the token to only what the sync needs: clone + push branch contents.
           permission-contents: write
           permission-metadata: read
+          permission-workflows: write
 
       - name: Get default branch of external repo
         id: branch
