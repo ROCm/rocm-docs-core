@@ -26,6 +26,17 @@ numpy
 autodoc
 joblib
 
+# Required by: hip-python, hipraft, hipvs (Python API reference generation)
+sphinx-autoapi
+
+# Required by: hipdf, hipmm (notebooks, NumPy-style docstrings, Markdown tables)
+nbsphinx
+numpydoc
+sphinx-markdown-tables
+
+# Required by: hipmm
+sphinxcontrib-jquery
+
 # Required by: ROCm
 sphinx_substitution_extensions
 sphinx-reredirects
